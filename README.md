@@ -19,7 +19,13 @@ Every deletion requires your explicit confirmation. Files are moved to Trash, no
 
 ## Install
 
-Copy `cleanup.md` to your Claude Code commands directory:
+```bash
+curl -fsSL https://raw.githubusercontent.com/katsuki916/claude-code-cleanup-skill/main/install.sh | bash
+```
+
+Then type `/cleanup` in Claude Code.
+
+### Manual install
 
 ```bash
 # For personal use (available in all projects)
@@ -29,8 +35,6 @@ cp cleanup.md ~/.claude/commands/cleanup.md
 mkdir -p .claude/commands
 cp cleanup.md .claude/commands/cleanup.md
 ```
-
-Then type `/cleanup` in Claude Code.
 
 ## License
 
