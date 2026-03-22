@@ -20,7 +20,7 @@ Every deletion requires your explicit confirmation. Files are moved to Trash, no
 ## Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/katsuki916/claude-code-cleanup-skill/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ktknd/claude-code-cleanup-skill/main/install.sh | bash
 ```
 
 Then type `/cleanup` in Claude Code.

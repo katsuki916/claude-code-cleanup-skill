@@ -3,7 +3,7 @@ set -e
 
 DEST="$HOME/.claude/commands"
 FILE="cleanup.md"
-URL="https://raw.githubusercontent.com/katsuki916/claude-code-cleanup-skill/main/cleanup.md"
+URL="https://raw.githubusercontent.com/ktknd/claude-code-cleanup-skill/main/cleanup.md"
 
 mkdir -p "$DEST"
 
